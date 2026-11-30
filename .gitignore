@@ -10,6 +10,7 @@ node_modules/
 outputs/
 recordings/
 *.wav
+!media/voice/*.wav
 *.flac
 *.mp3
 *.m4a

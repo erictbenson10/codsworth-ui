@@ -3,3 +3,4 @@
 *.jpg binary
 *.mp4 binary
 *.webm binary
+media/voice/*.wav filter=lfs diff=lfs merge=lfs -text

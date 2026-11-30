@@ -2,9 +2,11 @@
 
 A terminal assistant interface and an expressive pixel character, built by Eric Benson. Streaming conversations, independent workstreams, a compact side tray, keyboard-first interaction, and a shared browser/terminal animation system.
 
-![Codsworth terminal with fictional demo content](media/terminal.png)
+[![Codsworth terminal and animated character](media/codsworth-demo.gif)](media/codsworth-voice-demo.mp4)
 
-Actual terminal renderer with a scripted fixture conversation; no model or backend connected. [Watch the terminal recording](media/terminal-demo.mp4).
+**[Watch with Codsworth's voice](media/codsworth-voice-demo.mp4)** · [Download the GIF](media/codsworth-demo.gif) · [Still image](media/codsworth-voice-demo.png)
+
+A 15-second tour of the actual terminal renderer, task tray, workstreams, and animated character. The conversation is scripted and the voice is prerecorded synthetic speech from the [pilot-step100 adapter](https://github.com/erictbenson10/codsworth-voice). No model or backend is connected during capture. The GIF is silent; the MP4 includes sound. [Audio and capture provenance](media/voice-demo.json).
 
 ## Try the interface
 
@@ -47,7 +49,7 @@ FFmpeg is optional for speech playback and microphone capture. Hold-Space record
 - `glyphs/`: the character generator, 20 expression/activity combinations, browser animator, transitions, and interaction scenes.
 - `scripts/`: the portable launcher and reproducible media captures.
 - `tests/`: client, renderer, animation, and browser regression tests.
-- `media/`: screenshots and silent recordings using fictional demo state.
+- `media/`: screenshots, a voiced tour, and silent recordings using fictional demo state. The three short generated voice samples use Git LFS.
 
 The animation is joint/pose driven; it is not a crossfade between still images. Browser and terminal rendering share the same geometry and exported animation catalog. Expressions are supplied by the host application, not inferred from audio or sentiment.
 
@@ -87,6 +89,8 @@ Media captures use Pillow, Python Playwright with Chromium, and FFmpeg:
 .venv/bin/python -m playwright install chromium
 .venv/bin/python scripts/capture_terminal.py
 .venv/bin/python scripts/capture_media.py
+git lfs pull --include='media/voice/**'
+.venv/bin/python scripts/capture_voice_demo.py
 ```
 
-See [capture provenance](media/provenance.json) for the source checksums and exact methods. The browser recordings show the existing scripted controls, without a model or audio.
+See [original capture provenance](media/provenance.json) and [voiced tour provenance](media/voice-demo-provenance.json) for source checksums and methods. The browser recordings show the existing scripted controls, without a model or audio. The voiced tour reuses the three included generated WAVs at their original speed, with the speaking animation and waveform aligned to playback. Its generation metadata is in [voice-demo.json](media/voice-demo.json); source game recordings and training data are not included.

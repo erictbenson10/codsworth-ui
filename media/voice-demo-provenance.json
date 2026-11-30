@@ -1,0 +1,29 @@
+{
+  "source_manifest": "voice-demo.json",
+  "synthetic_audio": true,
+  "scripted_conversation": true,
+  "live_backend": false,
+  "method": "Terminal.draw and original glyph frames, with archived pilot-step100 PCM; no inference",
+  "soundtrack_pcm_sha256": "0790319131bd27dfe22911e44f4a201cd4fc62277407f8f09a8fcbf8ba3fe35b",
+  "sources": {
+    "scripts/capture_voice_demo.py": "44b9d8b038d55491634debc9b7906e8e41bcb690e54f53751cab6412b9299e1f",
+    "scripts/capture_terminal.py": "8f4aa30d1e1d9c3c26456575ab35315152ae5fee1f6b58c2c89b34edaeb8eff2",
+    "agent/terminal.py": "dc3005e7682f550b0ed2981ab5781572fea8409bf21cfcc9de2e045d3e32f762",
+    "agent/glyph_terminal.py": "3dcc55ca6908a17466187b5054a7c3cd1d87c8eefc0c7e4b3636b0d7c665d7cf",
+    "media/voice-demo.json": "8f7bdbbd82cc48f750c76fc9ffaf09fbd8db6627be1aba44545b06d060d238fa"
+  },
+  "outputs": {
+    "codsworth-voice-demo.mp4": {
+      "bytes": 461355,
+      "sha256": "2c4e005458250469aa68fe4158c8c83ef54a54b14016561447b2ee0cbdbbca25"
+    },
+    "codsworth-demo.gif": {
+      "bytes": 1170364,
+      "sha256": "9a060f061d317946d3876e077ea3635ebc14e4fcf541eab0d225669e5295f334"
+    },
+    "codsworth-voice-demo.png": {
+      "bytes": 62918,
+      "sha256": "f817c7eb1c4e4206ea13fe706f24820d29fc160ca056bf5d0932e525e72ced51"
+    }
+  }
+}

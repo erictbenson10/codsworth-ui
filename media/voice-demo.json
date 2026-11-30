@@ -1,0 +1,69 @@
+{
+  "title": "Codsworth terminal and voice tour",
+  "synthetic_audio": true,
+  "scripted_conversation": true,
+  "live_backend": false,
+  "fps": 20,
+  "seconds": 15,
+  "sample_rate": 48000,
+  "voice_model": {
+    "project": "https://github.com/erictbenson10/codsworth-voice",
+    "base": "openbmb/VoxCPM2",
+    "base_revision": "32279effe8c19989596f05d353d1447f51d9e915",
+    "adapter": "pilot-step100",
+    "adapter_sha256": "a66d9122e975aa8dcaf18b41a374c923c987d23b6dbecee8af45017eba8f5144",
+    "reference_sha256": "41f27a619e19a33a05cf5425f140b6258425c321b3c4e0366e2c3f720756e929",
+    "reference_included": false,
+    "generation_source_revision": "f772e498a45fbb5fb8e13fbf9b9c48be9fe33e69",
+    "settings": {
+      "seeds": [
+        42
+      ],
+      "cfg_value": 2.0,
+      "inference_timesteps": 10,
+      "max_len": 1000,
+      "optimize": false,
+      "normalize": false,
+      "denoise": false,
+      "retry_badcase": false
+    }
+  },
+  "clips": [
+    {
+      "file": "voice/line-08-thoughtful-pilot-seed42.wav",
+      "sha256": "a3879aaca9dc6d935e22659c59ddebeb16e9f7968a5a1a65a169face97ad40f8",
+      "duration_seconds": 2.24,
+      "prompt_at": 0.4,
+      "start": 2.0,
+      "prompt": "Ready for a quick tour, Codsworth?",
+      "text": "Well, I suppose we had better begin.",
+      "expression": "neutral",
+      "exact_model_input": "(Draw out Well, pause naturally, then consider the rest.)Well, I suppose we had better begin.",
+      "seed": 42
+    },
+    {
+      "file": "voice/line-01-delighted-pilot-seed42.wav",
+      "sha256": "13ee69ae39fca4c7a01b65d44e1cb04a4ce9c40ea1dfbe44aa27859b7bb67697",
+      "duration_seconds": 1.12,
+      "prompt_at": 5.0,
+      "start": 6.5,
+      "prompt": "Keep my tasks beside the conversation.",
+      "text": "Very good, sir.",
+      "expression": "pleased",
+      "exact_model_input": "(Warm pleasure; light upward energy and a small pause before sir.)Very good, sir.",
+      "seed": 42
+    },
+    {
+      "file": "voice/line-04-sincere-pilot-seed42.wav",
+      "sha256": "fcb973683933a668439d8aa74e4bfb7f0e59755ee341224ce6aada67af02221e",
+      "duration_seconds": 1.28,
+      "prompt_at": 10.0,
+      "start": 11.5,
+      "prompt": "The release notes are ready.",
+      "text": "Oh, wonderful.",
+      "expression": "pleased",
+      "exact_model_input": "(Warm, uncomplicated delight.)Oh, wonderful.",
+      "seed": 42
+    }
+  ]
+}
